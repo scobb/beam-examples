@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained. Please don't follow the instructions below:** they recommend an npm package that doesn't send data to Beam.
+>
+> To add Beam to your site, use the script tag from your Beam dashboard, or follow a [setup guide](https://beam-privacy.com/for). Beam's current code is at [scobb/beam](https://github.com/scobb/beam).
+
 # beam-examples
 
 Working integration examples for [Beam](https://beam-privacy.com) — privacy-first, cookie-free web analytics.
